@@ -1,0 +1,169 @@
+*, 
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font: 16px "Lucida Grande", Helvetica, Arial, sans-serif;
+  line-height: 25px;
+  color: #333;
+  background-color: aliceblue;
+}
+
+a {
+  color: #00B7FF;
+}
+
+a:hover {
+  color: #15a9e4;
+}
+
+h2 {
+  margin: 20px 0;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+header, 
+main,
+footer p {
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  margin-top: 30px;
+
+  border-bottom: 1px solid #EBEBEB;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+header h1 a {
+  font-size: 18pt;
+  color: #EF7722;
+  text-decoration: none;
+}
+
+header ul a {
+  padding: 10px;
+  font-weight: bold;
+  color: #EF7722;
+
+  text-decoration: none;
+}
+
+header a:hover {
+  color: #FAA533;
+}
+
+main > div {
+  margin-bottom: 50px;
+}
+
+main > div:last-child a {
+  text-decoration: none;
+}
+
+main > div:last-child a:hover {
+  text-decoration: underline;
+}
+
+main > div:last-child div {
+  border: 1px solid #EBEBEB;
+  border-radius: 5px;
+  padding: 15px;
+  line-height: 30px;
+
+  font-family: 'Courier New', Courier, monospace;
+  margin-bottom: 20px;
+}
+
+main > div:last-child h2 {
+  margin-bottom: 15px;
+  margin-top: 0;
+}
+
+
+footer {
+  padding: 50px;
+  background-color: #EBEBEB;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: right;
+}
+
+footer p {
+  cursor: default;
+}
+
+
+
+
+
+
+
+
+@media(min-width: 850px) {
+
+  main {
+    overflow: auto;
+  }
+
+  main > div:first-child {
+    width: 65%;
+    float: left;
+  }
+  
+  main > div:last-child {
+    width: 30%;
+    float: right;
+  }
+
+  main > div:last-child div {
+    min-height: 300px;
+  }
+
+}
+
+
+
+
+
+@media(min-width: 1000px) {
+
+  header, 
+  main,
+  footer p {
+    width: 70%;
+  }
+}
+
+
+
+
+
+@media(min-width: 1300px) {
+
+  header, 
+  main,
+  footer p {
+    width: 915px;
+  }
+}
